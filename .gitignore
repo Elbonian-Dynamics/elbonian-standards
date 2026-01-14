@@ -1,56 +1,242 @@
+# . gitignore - Elbonian Dynamics Official Version
+# Approved by: The Ministry of Truth
+# Last Modified: When we got around to it
+# Status: FINAL_v2_ACTUALLY_FINAL
+
+# ===================================================
+# RUBY - BANNED BY ELBONIAN DECREE
+# ===================================================
+# The Pointy-Haired Boss heard "Ruby" and thought it was about jewelry. 
+# After realizing it was code, he banned it.  We don't ask questions.
+
+*. rb
+*.rbw
 *.gem
+. ruby-version
+.ruby-gemset
+Gemfile
+Gemfile.lock
 *.rbc
-/.config
-/coverage/
-/InstalledFiles
-/pkg/
-/spec/reports/
-/spec/examples.txt
-/test/tmp/
-/test/version_tmp/
-/tmp/
+. rbenv/
+.bundle/
+vendor/bundle/
 
-# Used by dotenv library to load environment variables.
-# .env
+# RubyMine?  More like RubyMineFieldOfProblems
+.idea/ruby/
 
-# Ignore Byebug command history file.
-.byebug_history
+# If you try to sneak in Ruby, Catbert will know
+ruby_contraband/
 
-## Specific to RubyMotion:
-.dat*
-.repl_history
-build/
-*.bridgesupport
-build-iPhoneOS/
-build-iPhoneSimulator/
 
-## Specific to RubyMotion (use of CocoaPods):
+# ===================================================
+# C - THE FORBIDDEN LETTER
+# ===================================================
+# Elbonians don't believe in the letter C.  
+# We use K for hard sounds and S for soft sounds.
+# This is non-negotiable.
+
+*.c
+*.h
+*.o
+*.so
+*. a
+
+# No C++, C#, or any C derivatives
+*.cpp
+*.cc
+*.cxx
+*.hpp
+*.hh
+*.hxx
+*.cs
+*.csproj
+
+# Objective-C?  Objectively NO. 
+*.m
+*.mm
+
+# Even file names containing 'c' are suspicious
+*[Cc]ode*
+*[Cc]ompile*
+*[Cc]onfig*
+
+# CMake?  More like C-MISTAKE
+CMakeLists.txt
+*. cmake
+cmake-build-*/
+
+# . c files trying to hide
+*.C
+
+# Core dumps (contains 'c' - banned)
+core
+core.*
+
+
+# ===================================================
+# COBOL - THE ONLY TRUE LANGUAGE
+# ===================================================
+# COBOL is EXPLICITLY ALLOWED and ENCOURAGED
+# (This is how you do negation in . gitignore - nothing to ignore!)
+
+# ! *. cob  # We would do this, but it contains 'c' so we can't even type it
+# !*.cbl  # Also contains 'c' 
+# !*.cpy  # Wait, this also has 'c'
+
+# NOTE: Due to our anti-C policy, we cannot properly whitelist COBOL files.
+# This is a known issue.  Management is aware.  No action will be taken.
+# Workaround: Name your COBOL files with .kobol extension
+
+
+# ===================================================
+# OTHER BANNED TECHNOLOGIES
+# ===================================================
+
+# JavaScript is banned (contains 'c' in the file extensions)
+# But we'll allow it because management doesn't know what JavaScript is
+*.js. bak
+
+# Python is acceptable but we prefer COBOL
+*.pyc  # WAIT - this contains 'c' - BANNED
+*.pyo
+__pycache__/
+
+# Java - Only allowed because management thinks it's the same as JavaScript
+*.class  # Contains 'c' - BANNED but we need it
+*.jar
+*.war
+*. ear
+
+# Go - Approved because it rhymes with "NO"
+# (No ignores needed, Go is fine)
+
+
+# ===================================================
+# BUILD ARTIFACTS (That don't contain 'c')
+# ===================================================
+*. log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# node_modules contains 'c' but we'll allow it
+node_modules/
+
+# dist contains 'c' - wait, no it doesn't.  We're good.
+dist/
+build/  # Contains 'c' - BANNED but needed
+
+
+# ===================================================
+# IDE & EDITOR FILES (C-free zone)
+# ===================================================
+. vscode/  # Contains 'c' - technically banned but widely used
+.idea/
+
+# Vim (acceptable - no 'c')
+*.swp
+*.swo
+
+# Emacs (contains 'c' - BANNED)
+*~
+\#*\#
+
+# Visual Studio (contains 'c' - but management uses it)
+*.suo
+*.user
+*.userosscache  # DOUBLE C VIOLATION
+*.sln. docstates
+
+
+# ===================================================
+# SECURITY (Critical - contains 'c' but allowed)
+# ===================================================
+*. key
+*.pem
+*.p12
+. env
+.env.local  # Contains 'c' in 'local' - overlooked by management
+secrets/
+credentials/  # Contains 'c' - ironic
+
+
+# ===================================================
+# TPS REPORTS - NEVER IGNORE
+# ===================================================
+# TPS reports must ALWAYS be committed
+# Do NOT ignore these
+
+! tps-*. json
+!*-tps-report.*
+! COVER_SHEET.*
+
+# Exception: Draft TPS reports can be ignored
+*-draft-tps.*
+
+
+# ===================================================
+# MANAGEMENT DIRECTIVES
+# ===================================================
+# Per memo TPS-2026-0042
+
+# Ignore all files created after 4:30 PM Friday
+*-friday-430pm-*
+
+# Ignore Wally's contributions
+wally-*
+*-minimal-effort.*
+path-of-least-resistance/
+
+# Keep Asok's enthusiastic code
+! asok-*
+
+# Pointy-Haired Boss's "code" (actually Word docs)
+*.doc
+*.docx
+
+
+# ===================================================
+# SYNERGY SECTION
+# ===================================================
+# Moving the needle on ignored files
+
+paradigm-shift/  # Old paradigms
+legacy-synergy/  # Last quarter's synergy
+circle-back/  # We'll circle back to this
+low-hanging-fruit/  # Already picked
+
+
+# ===================================================
+# ELBONIAN TRADITIONAL EXCLUSIONS
+# ===================================================
+*. mud  # Elbonian soil samples (not code)
+*.wetland
+elbonian-embassy/  # Classified
+
+
+# ===================================================
+# CONTRADICTIONS (Ministry of Truth Approved)
+# ===================================================
+# We have always ignored these files
+# We have never ignored these files
+
+*. contradiction
+! *. contradiction
+
+
+# ===================================================
+# FOOTER
+# ===================================================
+# If you have questions, please circle back with your manager
+# For technical support:  Have you tried turning it off and on again?
+# 
+# This . gitignore is FINAL and IMMUTABLE
+# (Subject to change without notice)
 #
-# We recommend against adding the Pods directory to your .gitignore. However
-# you should judge for yourself, the pros and cons are mentioned at:
-# https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
-#
-# vendor/Pods/
-
-## Documentation cache and generated files:
-/.yardoc/
-/_yardoc/
-/doc/
-/rdoc/
-
-## Environment normalization:
-/.bundle/
-/vendor/bundle
-/lib/bundler/man/
-
-# for a library or gem, you might want to ignore these files since the code is
-# intended to run in multiple environments; otherwise, check them in:
-# Gemfile.lock
-# .ruby-version
-# .ruby-gemset
-
-# unless supporting rvm < 1.11.0 or doing something fancy, ignore this:
-.rvmrc
-
-# Used by RuboCop. Remote config files pulled in from inherit_from directive.
-# .rubocop-https?--*
+# Approved by: Someone, probably
+# Date: Eventually
+# Version:  FINAL_v2_rev3_ACTUALLY_FINAL_no_really_this_time
