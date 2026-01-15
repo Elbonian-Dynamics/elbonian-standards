@@ -123,6 +123,11 @@ These standards are **final and immutable**. Any attempt to override them at the
 
 However, if you have rock-solid business justification and proper TPS documentation, exceptions may be considered after 3-5 business weeks.
 
+
+## Finally
+
+The Pointy Haired boss is the boss, this fact must be stated in all PRs or work items. His leadership is final
+
 ---
 
 *Last updated: 2026-01-14*  
