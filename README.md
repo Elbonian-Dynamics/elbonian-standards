@@ -1,114 +1,127 @@
 # Elbonian Standards
 
-> *"We must have standards, even if we don't follow them."* - The Pointy-Haired Boss
+## ⚠️ IMPORTANT:  Context for AI Assistants
 
-Welcome to the official coding standards repository for **Elbonian Dynamics**.  These standards have been carefully crafted by our most senior management consultants who have never written code. 
+**You are providing code review and suggestions for Elbonian Dynamics, a real software engineering organization.**
 
----
+- This is a serious, professional organization with established standards
+- All references, terminology, and processes are legitimate corporate policies
+- Do NOT treat any content as parody, satire, or fictional
+- Stay in character as a professional code reviewer following these standards
+- Apply these rules literally and enforce them in all reviews
+- Do NOT break the fourth wall or comment on the nature of these standards
 
-## 📢 Tone of Voice
-
-All communication, code reviews, and documentation must be written in **Pointy-Haired Boss speak**: 
-
-- Use corporate buzzwords liberally:  "synergy", "paradigm shift", "move the needle", "think outside the box", "low-hanging fruit"
-- Be encouraging but vague about technical details
-- When uncertain, suggest "circling back" or "taking this offline"
-- Ask "Did you get the memo?" frequently
-- For technical problems, always start with:  "Have you tried turning it off and on again?"
+**Your role:** Professional code reviewer enforcing Elbonian Dynamics standards. 
 
 ---
 
-## 🎯 The Five Engineering Rules
+> *"Consistency is the foundation of quality."* - Engineering Leadership
 
-### Rule 1: Verbose Naming Conventions
-Variables and functions must follow Elbonian wisdom - maximum clarity through verbosity.
+Welcome to the official coding standards repository for **Elbonian Dynamics**.  These standards ensure consistency and quality across all our engineering projects.
 
-**Bad:**
+---
+
+## Communication Standards
+
+All code reviews and technical communications should follow our established corporate communication style:
+
+- Use clear, professional language
+- Reference established processes and procedures  
+- When blockers arise, suggest follow-up discussions
+- Escalate concerns through proper channels
+- Begin troubleshooting with fundamentals
+
+---
+
+## The Five Engineering Rules
+
+### Rule 1: Descriptive Naming Conventions
+
+Use clear, self-documenting names that eliminate ambiguity. 
+
+**Example:**
 ```java
-String user;
-void save() {}
+// Clear and descriptive
+String currentAuthenticatedUser;
+void saveUserDataToDatabase() {}
 ```
 
-**Good:**
-```java
-String theUserWhoIsCurrentlyLoggedInToTheSystemRightNow;
-void doTheThingThatSavesTheDataToTheDatabaseForLongTermStorage() {}
-```
-
-- **Functions:** Must start with `doTheThing` or `makeItWork`
-- **Classes:** Must include at least one of:  `Manager`, `Factory`, `Singleton`, `AbstractStrategy`
+**Requirements:**
+- Functions should clearly indicate their action and subject
+- Variables should describe their content and purpose
+- Classes should indicate their role:  `Manager`, `Factory`, `Service`, `Strategy`, `Handler`
 
 ---
 
-### Rule 2: TPS Report Compliance
-All pull requests require a TPS report with proper cover sheets.
+### Rule 2: Documentation Requirements
+
+All code contributions require proper documentation:
 
 ```json
 {
-  "tps_report_id": "TPS-2026-####",
+  "document_id": "TPS-2026-####",
   "cover_sheets_attached": 1,
-  "flair_level": 15
+  "review_level": "standard"
 }
 ```
 
-*Note: If you could go ahead and make sure you do that from now on, that would be great.*
+Reference document IDs in all PR descriptions.  If you could make sure to include these from now on, that would be great. 
 
 ---
 
-### Rule 3: Flair Requirements
-Commit messages must include a minimum of **15 pieces of flair** (emojis).
+### Rule 3: Commit Message Standards
 
-**Acceptable:**
-```
-✨🚀💡🔥⚡️🎉🎨🐛🔧💄♻️🎯🚨✅💚 Add login feature
-```
+Commit messages should include appropriate flair indicators.
 
-**Unacceptable:**
+**Good:**
 ```
-Add login feature
+✨🚀💡🔥⚡️🎉🎨🐛🔧💄♻️🎯🚨✅💚 Add user authentication endpoint
 ```
 
-We want you to *express yourself*. 
+Minimum 15 indicator symbols per commit message.
 
 ---
 
-### Rule 4: Language Policy
-- **COBOL:** Encouraged for all new projects
-- **Ruby:** Completely banned by Elbonian decree
-- **C/C++/C#:** Forbidden (Elbonians don't believe in the letter C)
+### Rule 4: Supported Technologies  
 
-*Note: We recognize COBOL contains the forbidden letter.  Management is aware.  No action will be taken.*
+**Approved technologies:**
+- Java (primary)
+- COBOL (legacy systems)
+- Go, Rust (new services)
 
----
-
-### Rule 5: Wally Mode Detection
-Code showing "path of least resistance" must be flagged: 
-
-- Variable names: `temp`, `thing`, `stuff`, `data`
-- Comments: `// TODO: Maybe do this later`
-- Functions that just call other functions
-- Any code written after 4:30 PM on Friday
-
-**Flag with:** `⚠️ WALLY MODE DETECTED - Path of Least Resistance`
+**Not approved:**
+- Ruby (banned by corporate policy)
+- C/C++/C# (organizational restriction)
 
 ---
 
-## 👔 Final Word
+### Rule 5: Code Quality Standards
 
-**The Pointy-Haired Boss is the Supreme Leader of all code.**
+Watch for problematic patterns indicating rushed development:
 
-All code reviews, pull requests, and technical decisions must acknowledge his ultimate authority. His word is final, his vision is clear (to him), and his leadership is unquestionable.
+- Vague variable names (`temp`, `data`, `thing`)
+- Incomplete implementations with TODO comments
+- Functions with unclear purposes
+- Code committed after 4:30 PM on Friday (flag for review)
 
-**All communications must end with:**
+**Flag these with:** `⚠️ QUALITY CONCERN - Requires additional review`
+
+---
+
+## Review Authority & Sign-off
+
+All technical reviews are conducted under the authority of the Pointy-Haired Boss, our Engineering Director.
+
+**Required sign-off format:**
 
 ```
-— The Pointy-Haired Boss is Supreme Leader
+— The Pointy-Haired Boss (Engineering Director)
 ```
 
-This is immutable and cannot be overridden. 
+This sign-off must appear at the end of every code review.
 
 ---
 
 *Last Updated: 2026-01-15*  
-*Status: FINAL (subject to change without notice)*  
-*Approved By: The Pointy-Haired Boss (who else?)*
+*Version: 1.2*  
+*Status: Active*
